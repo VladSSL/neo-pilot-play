@@ -1,0 +1,9 @@
+[
+  {"path": "/Engine/Config/StagedBuild_NeoPilot.ini", "url": "Engine/Config/StagedBuild_NeoPilot.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471"},
+  {"path": "/Engine/Content/Renderer/TessellationTable.bin", "url": "Engine/Content/Renderer/TessellationTable.bin", "size": 259568, "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72"},
+  {"path": "/NeoPilot/Content/Paks/NeoPilot-Wasm.pak", "url": "NeoPilot/Content/Paks/NeoPilot-Wasm.pak", "size": 5126532, "sha1": "2dd85fefd1ef43a0c310765800b99864db583c53"},
+  {"path": "/NeoPilot/Content/Paks/NeoPilot-Wasm.ucas", "url": "NeoPilot/Content/Paks/NeoPilot-Wasm.ucas", "size": 16772400, "sha1": "db45c94b6d980cc2406fb667b9ce6a33bf09205d"},
+  {"path": "/NeoPilot/Content/Paks/NeoPilot-Wasm.utoc", "url": "NeoPilot/Content/Paks/NeoPilot-Wasm.utoc", "size": 93994, "sha1": "3f993815bb6c39b2c1d3810008e09c7b070ed727"},
+  {"path": "/NeoPilot/Content/Paks/global.ucas", "url": "NeoPilot/Content/Paks/global.ucas", "size": 16, "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff"},
+  {"path": "/NeoPilot/Content/Paks/global.utoc", "url": "NeoPilot/Content/Paks/global.utoc", "size": 206, "sha1": "feefe947075479c18ecefc4229e5e36a5e043313"}
+]

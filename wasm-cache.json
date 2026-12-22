@@ -1,0 +1,89 @@
+[
+ {
+  "url": "Engine/Config/StagedBuild_NeoPilot.ini",
+  "size": 3,
+  "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471",
+  "br": 0
+ },
+ {
+  "url": "Engine/Content/Renderer/TessellationTable.bin",
+  "size": 259568,
+  "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72",
+  "br": 0
+ },
+ {
+  "url": "NeoPilot/Binaries/Wasm/NeoPilot-Wasm-Shipping.js",
+  "size": 278087,
+  "sha1": "6b130ae7a5c2248f50d32c098aaf3c318efba7a2",
+  "br": 0
+ },
+ {
+  "url": "NeoPilot/Binaries/Wasm/NeoPilot-Wasm-Shipping.wasm",
+  "size": 146515847,
+  "sha1": "1f21f182f1f4f74ba703a8fe1d15af39b2f0ee64",
+  "br": 41040252,
+  "code": "0c62d74d7ff91938e07830606fb50dbd475d12ba",
+  "parts": [
+   {
+    "url": "NeoPilot/Binaries/Wasm/NeoPilot-Wasm-Shipping.wasm.00.bin",
+    "sha1": "0a594d1c714954962e7a245a7dc9c6cd0a644265",
+    "size": 33554432,
+    "gzip": true
+   },
+   {
+    "url": "NeoPilot/Binaries/Wasm/NeoPilot-Wasm-Shipping.wasm.01.bin",
+    "sha1": "41c7bf849168c856fa6643dbe01a9bb9cc2edf78",
+    "size": 33554432,
+    "gzip": true
+   },
+   {
+    "url": "NeoPilot/Binaries/Wasm/NeoPilot-Wasm-Shipping.wasm.02.bin",
+    "sha1": "42dfeae3b33331805a7d4c066f9ca436cf9a2dae",
+    "size": 33554432,
+    "gzip": true
+   },
+   {
+    "url": "NeoPilot/Binaries/Wasm/NeoPilot-Wasm-Shipping.wasm.03.bin",
+    "sha1": "3681180443e59f6df0df7dc47676f6c6a4350cd9",
+    "size": 33554432,
+    "gzip": true
+   },
+   {
+    "url": "NeoPilot/Binaries/Wasm/NeoPilot-Wasm-Shipping.wasm.04.bin",
+    "sha1": "4e1227962719468d650810c09bb44507910e7ac9",
+    "size": 12298119,
+    "gzip": true
+   }
+  ]
+ },
+ {
+  "url": "NeoPilot/Content/Paks/NeoPilot-Wasm.pak",
+  "size": 5126532,
+  "sha1": "2dd85fefd1ef43a0c310765800b99864db583c53",
+  "br": 0
+ },
+ {
+  "url": "NeoPilot/Content/Paks/NeoPilot-Wasm.ucas",
+  "size": 16772400,
+  "sha1": "db45c94b6d980cc2406fb667b9ce6a33bf09205d",
+  "br": 0
+ },
+ {
+  "url": "NeoPilot/Content/Paks/NeoPilot-Wasm.utoc",
+  "size": 93994,
+  "sha1": "3f993815bb6c39b2c1d3810008e09c7b070ed727",
+  "br": 0
+ },
+ {
+  "url": "NeoPilot/Content/Paks/global.ucas",
+  "size": 16,
+  "sha1": "e129f27c5103bc5cc44bcdf0a15e160d445066ff",
+  "br": 0
+ },
+ {
+  "url": "NeoPilot/Content/Paks/global.utoc",
+  "size": 206,
+  "sha1": "feefe947075479c18ecefc4229e5e36a5e043313",
+  "br": 0
+ }
+]
